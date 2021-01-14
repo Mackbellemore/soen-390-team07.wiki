@@ -1,0 +1,5 @@
+[ERP Requirements](https://docs.google.com/document/d/1a7AbEKoKOJlIpJtZ2wHKtrLEMlTvwd_1VaWwLZQVCw4/edit)
+
+[Course Plan](https://docs.google.com/document/d/1Tnzo3maPdEC8O5BIeQIRla99uJimfhGTA9ye2JnSqTY/edit#)
+
+[Course Google Drive](https://drive.google.com/drive/folders/1spmGSp18EXta-SNd8WFOENt_VyXwOW9e)
