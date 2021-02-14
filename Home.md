@@ -6,6 +6,14 @@
 
 # For team
 
+[Frontend](https://soen-390-team-07.netlify.app/)
+
+[Frontend Develop](https://develop--soen-390-team-07.netlify.app/)
+
+[Backend](https://mackbellemore-mackbellemore-soen-390-team07.zeet.app)
+
+[Backend develop](https://mackbellemore-mackbellemore-soen-390-team07-develop.zeet.app)
+
 [ClickUp Space](https://app.clickup.com/8609329/v/l/t/8609329)
 
 [ERP Requirements](https://docs.google.com/document/d/1a7AbEKoKOJlIpJtZ2wHKtrLEMlTvwd_1VaWwLZQVCw4/edit)
