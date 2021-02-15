@@ -14,7 +14,7 @@
 
 [Backend](https://mackbellemore-mackbellemore-soen-390-team07.zeet.app)
 
-[Backend develop](https://mackbellemore-mackbellemore-soen-390-team07-develop.zeet.app)
+[Backend Develop](https://mackbellemore-mackbellemore-soen-390-team07-develop.zeet.app)
 
 ## Resources
 
