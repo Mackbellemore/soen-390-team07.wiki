@@ -1,17 +1,13 @@
 - Hosted URLs
 
   - [Frontend](https://soen-390-team-07.netlify.app/)
-
   - [Frontend Develop](https://develop--soen-390-team-07.netlify.app/)
-
   - [Backend](https://mackbellemore-mackbellemore-soen-390-team07.zeet.app/)
-
   - [Backend Develop](https://mackbellemore-mackbellemore-soen-390-team07-develop.zeet.app/)
 
 - Backlog
 
   - [ClickUp Board view of all sprints](https://share.clickup.com/b/h/4-12792195-2/7f96c3330b6f8b0)
-
   - [ClickUp List view of all sprints](https://share.clickup.com/l/h/4-12792195-1/9ddd390e57fb76f)
 
 - [Software Architecture Document](https://docs.google.com/document/d/1D4yb6h4DZ2qTMCr9RecRtVzJNTVRHoonweeUNTTA46A/edit)
