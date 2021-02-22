@@ -7,4 +7,4 @@
 - [Figma UI Prototype](https://www.figma.com/file/1NeYMymzl5OYosLV0D24rM/PROTOTYPE?node-id=0%3A1)
 - [Testing Plan](https://github.com/Mackbellemore/soen-390-team07/blob/develop/docs/testing_plan.md)
 - Grade
-  - [Sprint 1](https://github.com/Mackbellemore/soen-390-team07/wiki/Grade---Sprint-1)
+  - [Grade Sprint 1](https://github.com/Mackbellemore/soen-390-team07/wiki/Grade---Sprint-1)
