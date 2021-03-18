@@ -11,6 +11,6 @@
 - UI Prototype
   - [Figma](https://www.figma.com/file/1NeYMymzl5OYosLV0D24rM/PROTOTYPE?node-id=0%3A1)
 - [Testing Plan](https://github.com/Mackbellemore/soen-390-team07/blob/develop/docs/testing_plan.md)
-- [Sprint 3 Defect Tracking](https://app.clickup.com/8609329/v/b/f/27411613?pr=12792195)
+- [Defect Tracking](https://app.clickup.com/8609329/v/b/5-27411613-2)
 - Grade
   - [Grade Sprint 1](https://github.com/Mackbellemore/soen-390-team07/wiki/Grade---Sprint-1)
