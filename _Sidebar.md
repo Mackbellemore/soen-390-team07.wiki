@@ -6,7 +6,7 @@
 - Backlog
   - [ClickUp Board view of all sprints](https://share.clickup.com/b/h/4-12792195-2/7f96c3330b6f8b0)
   - [ClickUp List view of all sprints](https://share.clickup.com/l/h/4-12792195-1/9ddd390e57fb76f)
-- [Software Architecture Document](https://docs.google.com/document/d/1D4yb6h4DZ2qTMCr9RecRtVzJNTVRHoonweeUNTTA46A/edit)
+- [Software Architecture Document](https://docs.google.com/document/d/1D4yb6h4DZ2qTMCr9RecRtVzJNTVRHoonweeUNTTA46A/edit?usp=sharing)
 - [Risk Assessment & Risk Management Plan](https://docs.google.com/document/d/1ZEZsKIZJ59H2JzHP7xk8eWHsuRXQEPJlmDedKEwACD4/edit?usp=sharing)
 - UI Prototype
   - [Figma](https://www.figma.com/file/1NeYMymzl5OYosLV0D24rM/PROTOTYPE?node-id=0%3A1)
